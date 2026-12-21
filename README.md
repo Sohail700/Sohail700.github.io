@@ -4,11 +4,6 @@
 
 **Browse with awareness. Review a website before you continue.**
 
-[![Manifest V3](https://img.shields.io/badge/Manifest-V3-1f6f50?style=flat-square)](#technology)
-[![License: MIT](https://img.shields.io/badge/License-MIT-c8a45d?style=flat-square)](LICENSE)
-[![Firefox Add-ons](https://img.shields.io/badge/Firefox-Add--ons-d46a38?style=flat-square)](https://addons.mozilla.org/en-US/firefox/addon/check-company/)
-
-
 *A small open-source project for more intentional browsing.*
 
 </div>
